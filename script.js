@@ -30,13 +30,14 @@
 
   if (copyBtn) {
     const email = copyBtn.getAttribute("data-email") || "";
-    const originalText = copyBtn.textContent;
+    const labelEl = copyBtn.querySelector("span") || copyBtn;
+    const originalText = labelEl.textContent;
     copyBtn.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(email);
-        copyBtn.textContent = "Copied to clipboard!";
+        labelEl.textContent = "Copied to clipboard!";
         setTimeout(() => {
-          copyBtn.textContent = originalText;
+          labelEl.textContent = originalText;
         }, 2000);
       } catch {
         window.location.href = `mailto:${email}`;

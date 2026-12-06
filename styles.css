@@ -221,6 +221,16 @@ a {
   border-color: rgba(255, 255, 255, 0.4);
 }
 
+.btn-email {
+  background: var(--accent-soft);
+  border-color: rgba(52, 211, 153, 0.35);
+  color: var(--accent);
+}
+
+.btn-email:hover {
+  border-color: var(--accent);
+}
+
 .icon-btn {
   width: 38px;
   height: 38px;
