@@ -193,6 +193,34 @@ a {
   color: var(--text);
 }
 
+.btn-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.btn-linkedin {
+  background: #0a66c2;
+  border-color: #0a66c2;
+  color: #ffffff;
+}
+
+.btn-linkedin:hover {
+  background: #004182;
+  border-color: #004182;
+}
+
+.btn-github {
+  background: #24292f;
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+.btn-github:hover {
+  background: #32383f;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
 .icon-btn {
   width: 38px;
   height: 38px;
