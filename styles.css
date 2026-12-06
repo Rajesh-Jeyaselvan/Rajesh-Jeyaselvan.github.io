@@ -196,7 +196,7 @@ a {
 
 /* Hero */
 .hero {
-  padding: 5.5rem 0 4.5rem;
+  padding: 4rem 0 3.5rem;
 }
 
 .hero-grid {
@@ -229,10 +229,10 @@ a {
 }
 
 .hero h1 {
-  margin: 0 0 1.15rem;
-  font-size: clamp(2.25rem, 4.4vw, 3.5rem);
-  line-height: 1.1;
-  letter-spacing: -0.03em;
+  margin: 0 0 1rem;
+  font-size: clamp(1.85rem, 3.1vw, 2.55rem);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
 }
 
 .gradient-text {
