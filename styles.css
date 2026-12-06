@@ -191,6 +191,29 @@ a {
 .btn-primary {
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
   color: #04110b;
+  box-shadow: 0 8px 24px rgba(52, 211, 153, 0.25);
+}
+
+.btn-primary:hover {
+  box-shadow: 0 12px 30px rgba(56, 189, 248, 0.35);
+}
+
+.btn-hero-secondary {
+  border-color: rgba(56, 189, 248, 0.35);
+  background: var(--surface);
+}
+
+.btn-hero-secondary:hover {
+  border-color: var(--accent-2);
+  box-shadow: 0 8px 24px rgba(56, 189, 248, 0.18);
+}
+
+.btn-arrow {
+  transition: transform 0.18s ease;
+}
+
+.btn-hero:hover .btn-arrow {
+  transform: translateX(3px);
 }
 
 .btn-outline {
