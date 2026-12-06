@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajesh Jeyaselvan — SDET &amp; Test Automation Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Rajesh Jeyaselvan — SDET & QA Automation Engineer specializing in Playwright, Selenium 4, Appium, Maestro, pytest, TestNG, and CI/CD with Allure reporting."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>rajesh<span class="accent">.qa</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#stack">Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#principles">Architecture</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <span id="theme-icon">&#9788;</span>
+        </button>
+        <a
+          href="https://github.com/Rajesh-Jeyaselvan"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline btn-sm"
+        >
+          GitHub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            SDET &amp; Test Automation Engineer
+          </div>
+          <h1>
+            Building resilient<br />
+            <span class="gradient-text">Web, Mobile &amp; API</span><br />
+            test frameworks.
+          </h1>
+          <p class="hero-desc">
+            I'm <strong>Rajesh Jeyaselvan</strong>. I architect scalable, parallelized
+            end-to-end automation suites in <strong>Python (Playwright, Appium, pytest)</strong>
+            and <strong>Java (Selenium 4, TestNG, Maven)</strong> with CI/CD pipelines and
+            interactive Allure reporting.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Frameworks</a>
+            <a
+              href="https://github.com/Rajesh-Jeyaselvan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              View GitHub Profile
+            </a>
+            <a href="mailto:rajeshjselvan@gmail.com" class="btn btn-ghost">Email Me</a>
+          </div>
+        </div>
+
+        <div class="terminal-card" aria-label="Automation profile summary">
+          <div class="terminal-header">
+            <span class="term-dot red"></span>
+            <span class="term-dot yellow"></span>
+            <span class="term-dot green"></span>
+            <span class="term-title">automation_profile.yaml</span>
+          </div>
+          <pre class="terminal-body"><code><span class="k">engineer</span>: <span class="s">"Rajesh Jeyaselvan"</span>
+<span class="k">focus</span>:
+  - <span class="s">"Web E2E (Playwright &amp; Selenium 4)"</span>
+  - <span class="s">"Mobile (Appium &amp; Maestro)"</span>
+  - <span class="s">"REST API Automation (pytest)"</span>
+<span class="k">patterns</span>:
+  - <span class="s">"Page Object Model (POM)"</span>
+  - <span class="s">"Thread-safe parallel execution"</span>
+  - <span class="s">"YAML / .properties externalized data"</span>
+<span class="k">ci_reporting</span>:
+  - <span class="s">"GitHub Actions + Allure HTML"</span>
+  - <span class="s">"Auto failure screenshots"</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Capabilities</span>
+          <h2>Core Automation Stack</h2>
+          <p>Tools and frameworks I use to ship fast, reliable feedback loops.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="card-icon">01</div>
+            <h3>Web UI Automation</h3>
+            <p>Cross-browser, headless-ready E2E suites with deterministic explicit waits and clean Page Objects.</p>
+            <ul class="tag-list">
+              <li>Playwright (Python)</li>
+              <li>Selenium 4 (Java 17)</li>
+              <li>Page Object Model</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">02</div>
+            <h3>Mobile Automation</h3>
+            <p>Unified Android &amp; iOS test layers combining Appium code-based flows with fast Maestro YAML checks.</p>
+            <ul class="tag-list">
+              <li>Appium 2.x</li>
+              <li>UiAutomator2 / XCUITest</li>
+              <li>Maestro YAML</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">03</div>
+            <h3>API &amp; Test Runners</h3>
+            <p>Data-driven, parallelized execution across REST APIs and UI layers with isolated test sessions.</p>
+            <ul class="tag-list">
+              <li>pytest &amp; pytest-xdist</li>
+              <li>TestNG &amp; @DataProvider</li>
+              <li>Python requests</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">04</div>
+            <h3>CI/CD &amp; Reporting</h3>
+            <p>Automated pipelines with environment overrides, failure screenshots, and rich Allure dashboards.</p>
+            <ul class="tag-list">
+              <li>GitHub Actions</li>
+              <li>Allure Reports</li>
+              <li>Maven / YAML Config</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Open Source</span>
+          <h2>Featured Automation Frameworks</h2>
+          <p>Production-style repositories engineered for maintainability, speed, and clear failure diagnostics.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">Python &middot; Multi-Layer</span>
+              <a
+                href="https://github.com/Rajesh-Jeyaselvan/python-playwright-appium-framework"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View Repo &rarr;
+              </a>
+            </div>
+            <h3>Unified Playwright, Appium, Maestro &amp; API Framework</h3>
+            <p class="project-desc">
+              A unified test automation framework covering Web UI (Playwright), Android &amp; iOS mobile
+              (Appium + Maestro), and REST APIs (<code>requests</code>) under one shared configuration,
+              logging, and Allure reporting backbone.
+            </p>
+            <ul class="project-highlights">
+              <li>Externalized YAML locators (<code>configs/locators/*.yaml</code>) and environment-aware test data</li>
+              <li>Pre-authenticated multi-role fixtures (<code>user_page</code>, <code>admin_page</code>) and isolated contexts</li>
+              <li>Parallel execution via <code>pytest-xdist</code> (<code>--dist loadscope</code>) &amp; journey-ordered Allure suites</li>
+              <li>GitHub Actions CI pipeline generating and uploading Allure HTML reports &amp; failure screenshots</li>
+            </ul>
+            <div class="tag-list">
+              <li>Python</li>
+              <li>Playwright</li>
+              <li>Appium</li>
+              <li>Maestro</li>
+              <li>pytest</li>
+              <li>Allure</li>
+              <li>GitHub Actions</li>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">Java 17 &middot; Web E2E</span>
+              <a
+                href="https://github.com/Rajesh-Jeyaselvan/selenium-e2e-suite"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View Repo &rarr;
+              </a>
+            </div>
+            <h3>Selenium 4 + TestNG Fluent POM Suite</h3>
+            <p class="project-desc">
+              A modular, thread-safe Java 17 UI automation framework built with Selenium 4, TestNG,
+              and Maven following the Fluent Page Object Model pattern against SauceDemo.
+            </p>
+            <ul class="project-highlights">
+              <li>Thread-safe parallel execution using <code>ThreadLocal&lt;WebDriver&gt;</code> with TestNG <code>parallel="methods"</code></li>
+              <li>Cross-browser &amp; headless CLI overrides (<code>chrome</code>, <code>edge</code>, <code>firefox</code>) via Maven <code>-D</code> flags</li>
+              <li>Centralized explicit waits in <code>BasePage</code> with <code>implicitlyWait</code> set to <code>0</code></li>
+              <li>Parallel <code>@DataProvider</code> negative tests &amp; <code>ITestListener</code> Allure failure screenshot attachments</li>
+            </ul>
+            <div class="tag-list">
+              <li>Java 17</li>
+              <li>Selenium 4.22</li>
+              <li>TestNG</li>
+              <li>Maven</li>
+              <li>Fluent POM</li>
+              <li>Allure</li>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Principles -->
+    <section id="principles" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Engineering Approach</span>
+          <h2>How I Design Test Frameworks</h2>
+          <p>Practices that keep test suites fast, deterministic, and easy for teams to scale.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="principle-card">
+            <h3>Thread-Safe Parallelism</h3>
+            <p>
+              Isolating browser/driver state per worker using <code>ThreadLocal&lt;WebDriver&gt;</code> in Java
+              and fresh Playwright <code>BrowserContext</code> instances with <code>pytest-xdist</code> in Python
+              so parallel runs never collide.
+            </p>
+          </div>
+          <div class="principle-card">
+            <h3>Deterministic Waits</h3>
+            <p>
+              Avoiding <code>Thread.sleep</code> and mixed implicit/explicit waits. Every interaction relies on
+              explicit visibility/clickability conditions or Playwright auto-waiting.
+            </p>
+          </div>
+          <div class="principle-card">
+            <h3>Zero Hardcoded Config</h3>
+            <p>
+              Separating locators, test data, and environment credentials into YAML / <code>.properties</code>
+              with <code>.env</code> and <code>-D</code> overrides for seamless local and CI execution.
+            </p>
+          </div>
+          <div class="principle-card">
+            <h3>Actionable Failure Diagnostics</h3>
+            <p>
+              Automatic full-page screenshots, API request/response attachments, execution logs, and
+              categorized Allure HTML reports generated on every CI run.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <span class="eyebrow">Get In Touch</span>
+          <h2>Let's Connect</h2>
+          <p>
+            Looking for an SDET or QA Automation Engineer who can build and scale automation from the ground up?
+            Feel free to reach out.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <button id="copy-email" class="btn btn-primary" type="button" data-email="rajeshjselvan@gmail.com">
+            Copy Email: rajeshjselvan@gmail.com
+          </button>
+          <a
+            href="https://github.com/Rajesh-Jeyaselvan"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+            title="Update this href with your LinkedIn profile URL"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Rajesh Jeyaselvan</span>
+      <span>Built with semantic HTML, CSS &amp; JS &middot; Hosted on GitHub Pages / Vercel</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
