@@ -279,14 +279,19 @@ a {
   transform: translateY(-2px);
 }
 
-.metric-value {
+.metric-value,
+.metric-value-sm {
   font-size: 1.85rem;
   font-weight: 800;
-  line-height: 1;
+  line-height: 1.15;
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+.metric-value-sm {
+  font-size: 1.25rem;
 }
 
 .metric-label {
