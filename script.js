@@ -44,4 +44,32 @@
       }
     });
   }
+
+  // Highlight active section in top nav pill
+  const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
+  const sections = navLinks
+    .map((link) => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean);
+
+  function setActiveNav(id) {
+    navLinks.forEach((link) => {
+      const isMatch = link.getAttribute("href") === `#${id}`;
+      link.classList.toggle("active", isMatch);
+    });
+  }
+
+  if (sections.length) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveNav(entry.target.id);
+          }
+        });
+      },
+      { rootMargin: "-35% 0px -55% 0px" }
+    );
+
+    sections.forEach((sec) => observer.observe(sec));
+  }
 })();
