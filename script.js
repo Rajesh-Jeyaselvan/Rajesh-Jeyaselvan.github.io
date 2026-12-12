@@ -48,7 +48,11 @@
   // Highlight active section in top nav pill
   const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
   const sections = navLinks
-    .map((link) => document.querySelector(link.getAttribute("href")))
+    .map((link) => {
+      const href = link.getAttribute("href");
+      const el = href === "#top" ? document.querySelector(".hero") : document.querySelector(href);
+      return el ? { id: href.slice(1), el } : null;
+    })
     .filter(Boolean);
 
   function setActiveNav(id) {
@@ -63,13 +67,26 @@
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            setActiveNav(entry.target.id);
+            const match = sections.find((s) => s.el === entry.target);
+            if (match) {
+              setActiveNav(match.id);
+            }
           }
         });
       },
       { rootMargin: "-35% 0px -55% 0px" }
     );
 
-    sections.forEach((sec) => observer.observe(sec));
+    sections.forEach((s) => observer.observe(s.el));
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (window.scrollY < 80) {
+          setActiveNav("top");
+        }
+      },
+      { passive: true }
+    );
   }
 })();
